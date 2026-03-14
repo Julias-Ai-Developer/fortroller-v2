@@ -173,7 +173,7 @@ function productCardHTML(p) {
           <span class="product-price">$${p.price}</span>
           ${p.oldPrice ? `<span class="product-price-old">$${p.oldPrice}</span>` : ''}
         </div>
-        <a href="https://wa.me/256700123456?text=Hello,%20I%20would%20like%20to%20order%20the%20${encodeURIComponent(p.name)}%20priced%20at%20%24${p.price}." 
+        <a href="https://wa.me/256777281693?text=Hello,%20I%20would%20like%20to%20order%20the%20${encodeURIComponent(p.name)}%20priced%20at%20%24${p.price}." 
            target="_blank" class="btn-whatsapp" onclick="event.stopPropagation()">
           <i class="fab fa-whatsapp"></i> Order on WhatsApp
         </a>
